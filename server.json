@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.brixtonpham/thuvienthayco-mcp",
+  "title": "Thư Viện Thầy Cô",
+  "description": "Vietnamese K-12 education MCP: KNTT solutions, CV 5512 lesson plans, CV 7991 exams & Socratic tutor",
+  "version": "1.0.0",
+  "websiteUrl": "https://thuvienthayco.com/ket-noi-claude",
+  "icons": [
+    {
+      "src": "https://thuvienthayco.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://thuvienthayco.com/favicon.png",
+      "mimeType": "image/png",
+      "sizes": ["32x32"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/brixtonpham/thuvienthayco-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.thuvienthayco.com/mcp"
+    }
+  ]
+}
