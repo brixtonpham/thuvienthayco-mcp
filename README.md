@@ -5,6 +5,8 @@
 [![Tools](https://img.shields.io/badge/Tools-48%20Tools%20%2B%203%20Prompts-1D4ED8?style=flat-square)](#tool-catalog--danh-mục-công-cụ)
 [![Website](https://img.shields.io/badge/Web-thuvienthayco.com-059669?style=flat-square)](https://thuvienthayco.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gray?style=flat-square)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-brixtonpham-thuvienthayco-mcp-3f076f6f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-brixtonpham-thuvienthayco-mcp-3f076f6f)
+
 
 **English** · **Tiếng Việt**
 
