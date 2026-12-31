@@ -9,17 +9,22 @@
     {
       "src": "https://thuvienthayco.com/favicon.svg",
       "mimeType": "image/svg+xml",
-      "sizes": ["any"]
+      "sizes": [
+        "any"
+      ]
     },
     {
       "src": "https://thuvienthayco.com/favicon.png",
       "mimeType": "image/png",
-      "sizes": ["32x32"]
+      "sizes": [
+        "32x32"
+      ]
     }
   ],
   "repository": {
     "url": "https://github.com/brixtonpham/thuvienthayco-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1518999586"
   },
   "remotes": [
     {
